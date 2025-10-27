@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🛒 My Shopping Cart</h1>
+
+  <div class="cart-item">
+    <img src="https://via.placeholder.com/80" alt="Product">
+    <h3>Product A</h3>
+    <p class="item-price">ksh1500.00</p>
+
+    <div class="quantity-controls">
+      <button class="minus-btn">-</button>
+      <input type="text" class="quantity" value="1">
+      <button class="plus-btn">+</button>
+    </div>
+
+    <button class="like-btn">❤️</button>
+    <button class="delete-btn">🗑️</button>
+  </div>
+
+  <div class="cart-item">
+    <img src="https://via.placeholder.com/80" alt="Product">
+    <h3>Product B</h3>
+    <p class="item-price">ksh3200.00</p>
+
+    <div class="quantity-controls">
+      <button class="minus-btn">-</button>
+      <input type="text" class="quantity" value="1">
+      <button class="plus-btn">+</button>
+    </div>
+
+    <button class="like-btn">❤️</button>
+    <button class="delete-btn">🗑️</button>
+  </div>
+
+  <div class="cart-total">
+    <h2>Total: <span class="total-price">ksh0.00</span></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
